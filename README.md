@@ -19,7 +19,7 @@
 </h2>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=9F48E9&center=true&vCenter=true&width=650&lines=Web+Developer+%26+Automation+Builder;Extensions+%7C+Bots+%7C+AI;Always+Learning%2C+Always+Building" alt="What I do">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=9F48E9&center=true&vCenter=true&width=650&lines=Web+Developer+%26+Automation+Builder;Extensions+%7C+Scripts+%7C+Bots+%7C+AI;Always+Learning%2C+Always+Building" alt="What I do">
 </p>
 
 ```javascript
@@ -28,7 +28,7 @@ const anik = {
   role: "Developer | Tech Enthusiast",
   interests: [
     "Web Development", "Automation Tools", "Extensions",
-    "Bots", "AI", "Blockchain", "Crypto"
+    "Bots", "Scrips", "AI", "Blockchain", "Crypto"
   ],
   daily: "Exploring new tech & learning new concepts",
   hobby: "Building cool tools & testing wild ideas",
