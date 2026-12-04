@@ -41,43 +41,42 @@ const anik = {
 ---
 
 <h2>
-<img 
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00C2FF&vCenter=true&width=450&lines=TECH+STACK" 
-alt="Typing Animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00C2FF&vCenter=true&width=450&lines=TECH+STACK" alt="Tech Stack">
 </h2>
+
 <div align="center">
 <table>
 <tr>
-<td><img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300C2FF" width="18" alt=""> <b>Languages</b></td>
+<td><img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300C2FF" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" align="absmiddle" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" align="absmiddle" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" align="absmiddle" alt="TypeScript">
+<img src="https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white" align="absmiddle" alt="C">
+<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" align="absmiddle" alt="Java">
 </td>
 </tr>
 <tr>
-<td><img src="https://api.iconify.design/lucide/palette.svg?color=%2300C2FF" width="18" alt=""> <b>Frontend</b></td>
+<td><img src="https://api.iconify.design/lucide/palette.svg?color=%2300C2FF" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Frontend</b></td>
 <td>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" align="absmiddle" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" align="absmiddle" alt="CSS">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" align="absmiddle" alt="React">
 </td>
 </tr>
 <tr>
-<td><img src="https://api.iconify.design/lucide/server.svg?color=%2300C2FF" width="18" alt=""> <b>Backend</b></td>
+<td><img src="https://api.iconify.design/lucide/server.svg?color=%2300C2FF" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Backend</b></td>
 <td>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" align="absmiddle" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" align="absmiddle" alt="Express">
 </td>
 </tr>
 <tr>
-<td><img src="https://api.iconify.design/lucide/wrench.svg?color=%2300C2FF" width="18" alt=""> <b>Tools</b></td>
+<td><img src="https://api.iconify.design/lucide/wrench.svg?color=%2300C2FF" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Tools</b></td>
 <td>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" align="absmiddle" alt="Docker">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" align="absmiddle" alt="Git">
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" align="absmiddle" alt="Figma">
 </td>
 </tr>
 </table>
@@ -85,67 +84,21 @@ alt="Typing Animation">
 
 ---
 
-<div>
-<picture>
-<source 
-media="(prefers-color-scheme: dark)" 
-srcset="https://github-readme-stats-one-pi-18.vercel.app/api?username=aonexyz&show_icons=true&count_private=true&hide_border=true&title_color=9F48E9&icon_color=9F48E9&text_color=c9d1d9&bg_color=0d1117"
->
-<source 
-media="(prefers-color-scheme: light)" 
-srcset="https://github-readme-stats-one-pi-18.vercel.app/api?username=aonexyz&show_icons=true&count_private=true&hide_border=true&title_color=000000&icon_color=000000&text_color=333333&bg_color=ffffff"
->
-<img 
-width="55%" 
-height="195px" 
-alt="GitHub Stats" 
-src="https://github-readme-stats-one-pi-18.vercel.app/api?username=aonexyz&show_icons=true&count_private=true&hide_border=true&title_color=000000&icon_color=000000&text_color=333333&bg_color=ffffff"
->
-</picture>
-<picture>
-<source 
-media="(prefers-color-scheme: dark)" 
-srcset="https://github-readme-stats-one-pi-18.vercel.app/api/top-langs/?username=aonexyz&layout=compact&hide_border=true&title_color=9F48E9&text_color=c9d1d9&bg_color=0d1117"
->
-<source 
-media="(prefers-color-scheme: light)" 
-srcset="https://github-readme-stats-one-pi-18.vercel.app/api/top-langs/?username=aonexyz&layout=compact&hide_border=true&title_color=000000&text_color=333333&bg_color=ffffff"
->
-<img 
-width="44%" 
-height="195px" 
-alt="Top Languages" 
-src="https://github-readme-stats-one-pi-18.vercel.app/api/top-langs/?username=aonexyz&layout=compact&hide_border=true&title_color=000000&text_color=333333&bg_color=ffffff"
->
-</picture>
-</div>
-
----
-
-<div align="center">
-  <!-- GitHub Streak Stats -->
-  <picture>
-    <source 
-      media="(prefers-color-scheme: dark)" 
-      srcset="https://github-readme-streak-stats-tawny-xi-41.vercel.app/?user=aonexyz&theme=aura&hide_border=false"
-    >
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://github-readme-streak-stats-tawny-xi-41.vercel.app/?user=aonexyz&theme=github&hide_border=false"
-    >
-    <img 
-      alt="GitHub Streak Stats" 
-      height="180em"
-      src="https://github-readme-streak-stats-tawny-xi-41.vercel.app/?user=aonexyz&theme=github&hide_border=false"
-    >
-  </picture>
-
+<h2>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00C2FF&vCenter=true&width=450&lines=GITHUB+STATS" alt="GitHub Stats">
+</h2>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=A1XIT&color=blueviolet&style=for-the-badge" alt="Profile views">
+<img width="49%" src="https://github-readme-stats-one-pi-18.vercel.app/api?username=aonexyz&show_icons=true&count_private=true&hide=prs,contribs&hide_border=true&title_color=9F48E9&icon_color=00C2FF&text_color=c9d1d9&bg_color=161b22" alt="GitHub Stats">
+<img width="49%" src="https://github-readme-stats-one-pi-18.vercel.app/api/top-langs/?username=aonexyz&layout=compact&card_width=436&hide_border=true&title_color=9F48E9&text_color=c9d1d9&bg_color=161b22" alt="Top Languages">
 </p>
-</div>
 
----
+<p align="center">
+<img height="180" src="https://github-readme-streak-stats-tawny-xi-41.vercel.app/?user=aonexyz&theme=aura&hide_border=false" alt="GitHub Streak">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=9F48E9&height=120&section=footer" width="100%" />
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=A1XIT&color=9F48E9&style=for-the-badge" alt="Profile views">
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=9F48E9&height=120&section=footer" width="100%" alt="">
